@@ -1,7 +1,7 @@
 {
   "_comment": "Single source of truth for the client list on auxiliary-brain.com and ianmelchior.com/work. Logo paths are relative to this file. Edit here only; both sites render it with js/clients.js.",
   "clients": [
-    { "name": "Capitol Corridor", "logo": "../images/capitol-corridor-logo.png" },
+    { "name": "Capitol Corridor Joint Powers Authority", "logo": "../images/capitol-corridor-logo.png" },
     { "name": "San Joaquin Regional Rail Commission", "logo": "../images/sjrrc-logo.png" },
     { "name": "Lighthouse Strategies", "logo": "../images/lighthouse-strategies.svg" },
     { "name": "Valdez for Colorado", "logo": "../images/valdez-colorado-logo.jpeg" },
